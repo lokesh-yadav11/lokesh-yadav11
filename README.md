@@ -12,8 +12,6 @@ I'm a Computer Science Engineering graduate specializing in Artificial Intellige
 
 ### 🛠️ Technical Skills
 
-**Programming:** Python, SQL
-
 **Data Analysis:** Pandas, NumPy, Excel
 
 **Visualization:** Power BI, Matplotlib, Seaborn
@@ -22,26 +20,12 @@ I'm a Computer Science Engineering graduate specializing in Artificial Intellige
 
 **Tools:** Jupyter Notebook, Git, GitHub
 
-### 📂 Featured Projects
-
-**1. Smart Face Attendance System**
-- Face recognition-based attendance management project.
-- Technology: Python.
-
-**2. Image Recognition**
-- Image recognition project using Python.
-- Technology: Python.
-
-**3. QR Code Generator**
-- A web-based QR code generation project.
-- Technology: HTML.
 
 ### 🎯 Career Interests
 
 - Data Analyst
 - Data Scientist
 - Machine Learning Engineer
-- AI/ML Developer
 
 ### 🤝 Connect With Me
 
